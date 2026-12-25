@@ -1,0 +1,21 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nginx-html
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <meta charset="UTF-8">
+      <title>GitOps Lab</title>
+      <style>
+        body { font-family: sans-serif; text-align: center; margin-top: 15%; background-color: #1e293b; color: #f8fafc; }
+        h1 { color: #38bdf8; }
+      </style>
+    </head>
+    <body>
+      <h1>¡Desplegado con Argo CD!</h1>
+      <p>Versión 1.0 gestionada desde GitHub.</p>
+    </body>
+    </html>
